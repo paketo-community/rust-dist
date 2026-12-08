@@ -1,17 +1,3 @@
-# Copyright 2018-2022 the original author or authors.
-#
-# Licensed under the Apache License, Version 2.0 (the "License");
-# you may not use this file except in compliance with the License.
-# You may obtain a copy of the License at
-#
-#      https://www.apache.org/licenses/LICENSE-2.0
-#
-# Unless required by applicable law or agreed to in writing, software
-# distributed under the License is distributed on an "AS IS" BASIS,
-# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-# See the License for the specific language governing permissions and
-# limitations under the License.
-
 api = "0.7"
 
 [buildpack]
@@ -39,18 +25,18 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:aded4e6c1d580415e7b594a3080d8e23e9cbe06f159f97e300aa6875211f71bf"
-    cpe = "cpe:2.3:a:rust:rust:1.99.1:*:*:*:*:*:*:*"
+    checksum = "sha256:5fb0a7fff979867975f375e23687d265254ffc4129325351bb611c209519cd0b"
+    cpe = "cpe:2.3:a:rust:rust:1.100.0:*:*:*:*:*:*:*"
     id = "rust"
     name = "Rust"
     os = "linux"
-    purl = "pkg:generic/rust@1.99.1?arch=amd64&checksum=aded4e6c1d580415e7b594a3080d8e23e9cbe06f159f97e300aa6875211f71bf&download_url=https://static.rust-lang.org/dist/rust-1.99.1-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 = "aded4e6c1d580415e7b594a3080d8e23e9cbe06f159f97e300aa6875211f71bf"
-    source = "https://static.rust-lang.org/dist/rustc-1.99.1-src.tar.gz"
-    source-checksum = "sha256:db56bbc64db491ceda6b78a2811a6d121c639338906fd944f720289cbd02245c"
+    purl = "pkg:generic/rust@1.100.0?arch=amd64&checksum=5fb0a7fff979867975f375e23687d265254ffc4129325351bb611c209519cd0b&download_url=https://static.rust-lang.org/dist/rust-1.100.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 = "5fb0a7fff979867975f375e23687d265254ffc4129325351bb611c209519cd0b"
+    source = "https://static.rust-lang.org/dist/rustc-1.100.0-src.tar.gz"
+    source-checksum = "sha256:e8904548563117043c24a67c4967119b7c9ed304821988283e7681122ceec98b"
     stacks = ["*"]
-    uri = "https://static.rust-lang.org/dist/rust-1.99.1-x86_64-unknown-linux-gnu.tar.gz"
-    version = "1.99.1"
+    uri = "https://static.rust-lang.org/dist/rust-1.100.0-x86_64-unknown-linux-gnu.tar.gz"
+    version = "1.100.0"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
@@ -62,18 +48,64 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:703b190f0d723ae68985797f3bb5f62f01b1723f138464c6f30f32b766eb0abf"
-    cpe = "cpe:2.3:a:rust:rust:1.99.1:*:*:*:*:*:*:*"
+    checksum = "sha256:95dabd6b3a6c7114646e067a36f512cbbf03eb09bec8b0dbef454aa2c721c364"
+    cpe = "cpe:2.3:a:rust:rust:1.100.0:*:*:*:*:*:*:*"
     id = "rust"
     name = "Rust"
     os = "linux"
-    purl = "pkg:generic/rust@1.99.1?arch=arm64&checksum=703b190f0d723ae68985797f3bb5f62f01b1723f138464c6f30f32b766eb0abf&download_url=https://static.rust-lang.org/dist/rust-1.99.1-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 = "703b190f0d723ae68985797f3bb5f62f01b1723f138464c6f30f32b766eb0abf"
-    source = "https://static.rust-lang.org/dist/rustc-1.99.1-src.tar.gz"
-    source-checksum = "sha256:db56bbc64db491ceda6b78a2811a6d121c639338906fd944f720289cbd02245c"
+    purl = "pkg:generic/rust@1.100.0?arch=arm64&checksum=95dabd6b3a6c7114646e067a36f512cbbf03eb09bec8b0dbef454aa2c721c364&download_url=https://static.rust-lang.org/dist/rust-1.100.0-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 = "95dabd6b3a6c7114646e067a36f512cbbf03eb09bec8b0dbef454aa2c721c364"
+    source = "https://static.rust-lang.org/dist/rustc-1.100.0-src.tar.gz"
+    source-checksum = "sha256:e8904548563117043c24a67c4967119b7c9ed304821988283e7681122ceec98b"
     stacks = ["*"]
-    uri = "https://static.rust-lang.org/dist/rust-1.99.1-aarch64-unknown-linux-gnu.tar.gz"
-    version = "1.99.1"
+    uri = "https://static.rust-lang.org/dist/rust-1.100.0-aarch64-unknown-linux-gnu.tar.gz"
+    version = "1.100.0"
+
+    [[metadata.dependencies.licenses]]
+      type = "Apache-2.0"
+      uri = "https://github.com/rust-lang/rust/blob/master/LICENSE-APACHE"
+
+    [[metadata.dependencies.licenses]]
+      type = "MIT"
+      uri = "https://github.com/rust-lang/rust/blob/master/LICENSE-MIT"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:0b9af2dbe8d25733adcaac2da452fbe3e43cf4300255102d20d4d1c2e386935d"
+    cpe = "cpe:2.3:a:rust:rust:1.100.1:*:*:*:*:*:*:*"
+    id = "rust"
+    name = "Rust"
+    os = "linux"
+    purl = "pkg:generic/rust@1.100.1?arch=amd64&checksum=0b9af2dbe8d25733adcaac2da452fbe3e43cf4300255102d20d4d1c2e386935d&download_url=https://static.rust-lang.org/dist/rust-1.100.1-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 = "0b9af2dbe8d25733adcaac2da452fbe3e43cf4300255102d20d4d1c2e386935d"
+    source = "https://static.rust-lang.org/dist/rustc-1.100.1-src.tar.gz"
+    source-checksum = "sha256:67a6e519b177b5f62cb3685a200527fc0fc685df40a33ca2017f14bafd6bf710"
+    stacks = ["*"]
+    uri = "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-unknown-linux-gnu.tar.gz"
+    version = "1.100.1"
+
+    [[metadata.dependencies.licenses]]
+      type = "Apache-2.0"
+      uri = "https://github.com/rust-lang/rust/blob/master/LICENSE-APACHE"
+
+    [[metadata.dependencies.licenses]]
+      type = "MIT"
+      uri = "https://github.com/rust-lang/rust/blob/master/LICENSE-MIT"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:f86f656ac30e656a306e3af48b8333fe9e9616454301714358c05a91dfd2754e"
+    cpe = "cpe:2.3:a:rust:rust:1.100.1:*:*:*:*:*:*:*"
+    id = "rust"
+    name = "Rust"
+    os = "linux"
+    purl = "pkg:generic/rust@1.100.1?arch=arm64&checksum=f86f656ac30e656a306e3af48b8333fe9e9616454301714358c05a91dfd2754e&download_url=https://static.rust-lang.org/dist/rust-1.100.1-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 = "f86f656ac30e656a306e3af48b8333fe9e9616454301714358c05a91dfd2754e"
+    source = "https://static.rust-lang.org/dist/rustc-1.100.1-src.tar.gz"
+    source-checksum = "sha256:67a6e519b177b5f62cb3685a200527fc0fc685df40a33ca2017f14bafd6bf710"
+    stacks = ["*"]
+    uri = "https://static.rust-lang.org/dist/rust-1.100.1-aarch64-unknown-linux-gnu.tar.gz"
+    version = "1.100.1"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
